@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#ED27C121">
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="2"
+        android:columnCount="3"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/kosc1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/kosc0" />
+
+        <ImageView
+            android:id="@+id/kosc2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/kosc0" />
+
+        <ImageView
+            android:id="@+id/kosc3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/kosc0" />
+
+        <ImageView
+            android:id="@+id/kosc4"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/kosc0" />
+
+        <ImageView
+            android:id="@+id/kosc5"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@drawable/kosc0" />
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/przyciskRzut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RZUT"
+        android:backgroundTint="#ED275021"
+        android:layout_margin="10dp" />
+
+    <TextView
+        android:id="@+id/wynikTekst"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="40sp"
+        android:layout_margin="10dp" />
+
+</LinearLayout>

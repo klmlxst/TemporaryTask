@@ -1,0 +1,4 @@
+System operacyjny: Windows
+Srodowisko programistyczne: Visual Studio 2022, Android Studio
+Emulator: Pixel 5 API 33 (Android)
+Jezyki programowania: C#, Java, XML
